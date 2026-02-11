@@ -1,0 +1,44 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "科学计算器",
+      "category": "计算器",
+      "price": 129.99,
+      "stock": 50,
+      "description": "多功能科学计算器，支持三角函数、对数等高级计算"
+    },
+    {
+      "id": 2,
+      "name": "财务计算器",
+      "category": "计算器",
+      "price": 299.99,
+      "stock": 30,
+      "description": "专业财务计算器，支持现金流分析、投资计算"
+    },
+    {
+      "id": 3,
+      "name": "图形计算器",
+      "category": "计算器",
+      "price": 899.99,
+      "stock": 15,
+      "description": "高端图形计算器，支持函数绘图、统计分析"
+    },
+    {
+      "id": 4,
+      "name": "便携计算器",
+      "category": "计算器",
+      "price": 29.99,
+      "stock": 100,
+      "description": "小巧便携计算器，适合日常使用"
+    },
+    {
+      "id": 5,
+      "name": "电子计算器",
+      "category": "计算器",
+      "price": 49.99,
+      "stock": 80,
+      "description": "标准电子计算器，适合办公使用"
+    }
+  ]
+}
